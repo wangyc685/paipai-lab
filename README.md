@@ -25,6 +25,10 @@ B 站 [驰宇w](https://space.bilibili.com/650438749) 的视频系列「派派�
 | 主线 14 | 汉诺塔 64 层要搬 5849 亿年（递归） | [ep14-recursion](ep14-recursion/) |
 | 主线 15 | 集齐 100 张卡要抽几次？派派抽了 764 次（集合 set） | [ep15-set](ep15-set/) |
 | 主线 16 | 程序员的浪漫：派派用一行 Python 绣了一颗心（列表推导式） | [ep16-comprehension](ep16-comprehension/) |
+| 主线 17 | 装一千万个数只占 200 字节！派派的「时空暂停机」（生成器 yield） | [ep17-generator](ep17-generator/) |
+| 主线 18 | 只加了一行代码，慢吞吞的递归提速 21 万倍！（装饰器 @decorator） | [ep18-decorator](ep18-decorator/) |
+| 主线 19 | 一行代码，把 400 支彩铅排成彩虹色轮！（lambda 与 sorted 排序） | [ep19-sort](ep19-sort/) |
+| 主线 20 | 一行正则，0.23 毫秒从一万字星河抓出全部线索！（正则表达式 re） | [ep20-regex](ep20-regex/) |
 
 ## 挑战题
 
